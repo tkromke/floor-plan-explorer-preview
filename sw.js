@@ -1,6 +1,6 @@
 const PREFIX = 'bto-3d-viewer:' + self.registration.scope + ':'
-const CACHE = PREFIX + "7bbdf45e"
-const FILES = ["./","apple-touch-icon.png","assets/index-Buqx2xBK.js","assets/index-C7uof911.css","assets/plus-jakarta-sans-latin-wght-normal-eXO_dkmS.woff2","assets/roomDetect-BAsGOW0T.js","icon.svg","index.html"].map((file) => new URL(file, self.registration.scope).href)
+const CACHE = PREFIX + "a962c20a"
+const FILES = ["./","apple-touch-icon.png","assets/index-Bvugv-DK.js","assets/index-C7uof911.css","assets/plus-jakarta-sans-latin-wght-normal-eXO_dkmS.woff2","assets/roomDetect-D5oAAatk.js","icon.svg","index.html"].map((file) => new URL(file, self.registration.scope).href)
 const PAGE = new URL('index.html', self.registration.scope).href
 
 self.addEventListener('install', (event) => {
